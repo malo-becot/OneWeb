@@ -249,6 +249,16 @@ section{padding:96px 0;border-bottom:1px solid var(--frost)}
 main{overflow-x:clip}
 h1,h2,h3{text-wrap:balance}
 p,li,dd,figcaption,blockquote,summary,.lead,.t{text-wrap:pretty}
+/* Pastille de lancement */
+.soon{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:400;letter-spacing:.02em;color:#8a4b00;background:#fff3dc;border:1px solid #f5d199;border-radius:999px;padding:3px 10px;margin:10px 0 0;white-space:nowrap;width:max-content}
+.soon::before{content:"";width:6px;height:6px;border-radius:50%;background:#f08c00;animation:soonpulse 1.8s ease-in-out infinite}
+@keyframes soonpulse{50%{opacity:.35}}
+.offer .soon{margin:-6px 0 0}
+.label+div>.soon{margin:-10px 0 18px}
+label small.soon{display:flex;margin:4px 0 0;font-size:11px;padding:1px 8px}
+.perks .soon-in{display:inline-flex!important;margin:0 0 0 8px;font-size:11px;padding:1px 8px;vertical-align:middle}
+.offer.feat .soon,.vip-box .soon{color:#fff;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35)}
+.launched .soon{display:none!important}
 /* Local et Team */
 .where{display:flex;flex-wrap:wrap;gap:8px;margin:-24px 0 36px}
 .where span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--frost);color:var(--steel);background:#fff}
@@ -558,6 +568,9 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.words .w>span{opacity:1;transform:none}html{scroll-behavior:auto}}
 :focus-visible{outline:2px solid var(--indigo-hover);outline-offset:2px}
 </style>
+<script>/* Lancement OneWeb Local et Team : pastilles retirées automatiquement le 1er janvier 2027 à 00h00 (Paris) */
+window.LAUNCH = Date.parse('2027-01-01T00:00:00+01:00');
+if (Date.now() >= LAUNCH) document.documentElement.classList.add('launched');</script>
 </head>
 <body class="no-js">
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -737,7 +750,7 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
       </article>
       <article class="offer rv">
         <div class="ico-box"><svg><use href="#i-radar"/></svg></div>
-        <span class="tag">Visibilité locale</span>
+        <span class="tag">Visibilité locale</span><span class="soon">Disponible le 1er janvier 2027</span>
         <h3>OneWeb Local<small class="fr">Google, annuaires et IA</small></h3>
         <p>Votre fiche Google optimisée, votre entreprise présente sur les annuaires et mieux comprise par les IA comme ChatGPT, Gemini ou Perplexity.</p>
         <div class="price"><small class="pre">dès</small>59€ <small>/ mois</small></div>
@@ -745,7 +758,7 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
       </article>
       <article class="offer rv">
         <div class="ico-box"><svg><use href="#i-team"/></svg></div>
-        <span class="tag">Mails pro</span>
+        <span class="tag">Mails pro</span><span class="soon">Disponible le 1er janvier 2027</span>
         <h3>OneWeb Team<small class="fr">Adresses mail professionnelles</small></h3>
         <p>Des adresses à votre nom de domaine pour toute l'équipe, avec signatures professionnelles et installation sur vos appareils.</p>
         <div class="price"><small class="pre">dès</small>149€ <small>+ 19€/mois</small></div>
@@ -901,7 +914,7 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
 <section id="local">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="label rv">OneWeb Local · visibilité locale</div><h2 class="rv">Soyez trouvé, <span class="hl">sur Google comme dans les IA.</span></h2></div>
+      <div><div class="label rv">OneWeb Local · visibilité locale</div><div class="rv"><span class="soon">Disponible le 1er janvier 2027</span></div><h2 class="rv">Soyez trouvé, <span class="hl">sur Google comme dans les IA.</span></h2></div>
       <p class="lead rv">Quand un client cherche « plombier près de chez moi », il regarde Google Maps, les annuaires, et de plus en plus ChatGPT ou Gemini. OneWeb Local soigne votre présence partout où l'on vous cherche.</p>
     </div>
     <div class="where rv" aria-label="Où vous serez visible"><span>Google</span><span>Bing</span><span>PagesJaunes</span><span>Yelp</span><span>Foursquare</span><span>Apple Plans*</span><span class="ia">ChatGPT</span><span class="ia">Gemini</span><span class="ia">Perplexity</span></div>
@@ -950,7 +963,7 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
 <section id="team" class="team">
   <div class="wrap split">
     <div>
-      <div class="label rv">OneWeb Team · adresses mail pro</div>
+      <div class="label rv">OneWeb Team · adresses mail pro</div><div class="rv"><span class="soon">Disponible le 1er janvier 2027</span></div>
       <h2 class="rv">Des mails à votre nom, <span class="hl">pour toute l'équipe.</span></h2>
       <p class="lead rv">Fini les adresses en gmail.com : vos collaborateurs écrivent depuis contact@votre-entreprise.fr, avec une signature soignée. Je m'occupe de tout, de la configuration à l'installation sur vos téléphones et ordinateurs.</p>
       <ul class="checks rv">
@@ -995,8 +1008,8 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
             <li><svg><use href="#i-globe"/></svg><div>Nom de domaine offert<span>Une économie d'environ 10€ par an.</span></div></li>
             <li><svg><use href="#i-site"/></svg><div>Hébergement offert<span>Sous certaines conditions, à voir ensemble.</span></div></li>
             <li><svg><use href="#i-qr"/></svg><div>OneWeb Review à 15€/mois<span>Au lieu de 19€/mois.</span></div></li>
-            <li><svg><use href="#i-radar"/></svg><div>OneWeb Local à prix réduit<span>Mise en place 149€, Essentiel 49€/mois, Pro 79€/mois.</span></div></li>
-            <li><svg><use href="#i-team"/></svg><div>OneWeb Team à prix réduit<span>Pack à 99€ ; adresse, signature et portail seuls offerts.</span></div></li>
+            <li><svg><use href="#i-radar"/></svg><div>OneWeb Local à prix réduit<span class="soon soon-in">1er janvier 2027</span><span>Mise en place 149€, Essentiel 49€/mois, Pro 79€/mois.</span></div></li>
+            <li><svg><use href="#i-team"/></svg><div>OneWeb Team à prix réduit<span class="soon soon-in">1er janvier 2027</span><span>Pack à 99€ ; adresse, signature et portail seuls offerts.</span></div></li>
             <li><svg><use href="#i-lock"/></svg><div>Garantie de non‑augmentation<span>Vos tarifs restent inchangés.</span></div></li>
             <li><svg><use href="#i-tag"/></svg><div>Promotions exclusives<span>Des offres réservées aux membres VIP, ainsi que d'autres avantages.</span></div></li>
           </ul>
@@ -1169,8 +1182,8 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
           <label><input type="checkbox" name="offres" value="OneWeb Sites"><span>Sites (création) · 300€</span></label>
           <label><input type="checkbox" name="offres" value="OneWeb Care"><span>Care (maintenance) · dès 29€</span></label>
           <label><input type="checkbox" name="offres" value="OneWeb Review"><span>Review (avis Google) · 19€/mois</span></label>
-          <label><input type="checkbox" name="offres" value="OneWeb Local"><span>Local (visibilité) · dès 59€/mois</span></label>
-          <label><input type="checkbox" name="offres" value="OneWeb Team"><span>Team (mails pro) · dès 149€</span></label>
+          <label><input type="checkbox" name="offres" value="OneWeb Local"><span>Local (visibilité) · dès 59€/mois<small class="soon">dès le 1er janvier 2027</small></span></label>
+          <label><input type="checkbox" name="offres" value="OneWeb Team"><span>Team (mails pro) · dès 149€<small class="soon">dès le 1er janvier 2027</small></span></label>
           <label><input type="checkbox" name="offres" value="OneWeb VIP"><span>VIP (abonnement) · 99€/an</span></label>
         </div>
       </div>
@@ -1197,7 +1210,7 @@ header.top .burger{color:#fff;border-color:rgba(255,255,255,.2)}
       <div><h3 class="foot-t">Contact</h3><ul><li><a href="tel:+33777788562">07 77 78 85 62</a></li><li><a class="mail-link" href="mailto:contact@malo-oneweb.fr?subject=Demande%20par%20rapport%20%C3%A0%20vos%20Services%20d%27Accompagnement%20Web&amp;body=Bonjour%2C%0A%0AJ%27aimerais%20en%20savoir%20plus%20sur%20vos%20services.%0A%0A">contact@malo-oneweb.fr</a></li><li><a href="https://tally.so/r/rjxBel" target="_blank" rel="noopener">Demande de devis</a></li><li><a href="#zone">Longages (31) · à distance partout en France</a></li></ul></div>
       <div><h3 class="foot-t">Suivre</h3><ul><li><a href="https://www.instagram.com/malo.oneweb" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61594861750441" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://share.google/DD7uOuEbsURMxU5QQ" target="_blank" rel="noopener">Fiche Google</a></li></ul></div>
     </div>
-    <div class="foot-b"><span>© <span id="year">2026</span> Malo OneWeb. Tous droits réservés.</span><span>Conçu avec soin à Longages (31).</span></div>
+    <div class="foot-b"><span>© <span id="year">2026</span> Malo OneWeb. Tous droits réservés. · <a href="/cgv/">Conditions générales de vente</a></span><span>Conçu avec soin à Longages (31).</span></div>
   </div>
 </footer>
 
@@ -1396,6 +1409,15 @@ onScroll();
     const t = last.nodeValue, m = t.match(/^(.*\S)\s+(\S{1,14}\s*)$/s);
     if (m && (el.textContent.trim().split(/\s+/).length > 3)) last.nodeValue = m[1] + '\u00a0' + m[2];
   });
+})();
+
+// Lancement Local et Team : retire les pastilles à 00h00 le 1er janvier 2027, même si la page est ouverte
+(() => {
+  const go = () => document.documentElement.classList.add('launched');
+  const left = window.LAUNCH - Date.now();
+  if (left <= 0) return go();
+  const tick = () => { const r = window.LAUNCH - Date.now(); if (r <= 0) go(); else setTimeout(tick, Math.min(r, 3600e3)); };
+  setTimeout(tick, Math.min(left, 3600e3));
 })();
 
 // Portfolio : ouverture du site par un rideau aux couleurs du site
