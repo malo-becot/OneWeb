@@ -29,7 +29,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);letter-spacing:-.03em;line-hei
 .toc ol{list-style:none;counter-reset:a;display:grid;gap:2px;max-height:calc(100vh - 150px);overflow:auto}
 .toc li{counter-increment:a}
 .toc a{display:block;color:var(--steel);text-decoration:none;padding:4px 8px;border-radius:4px}
-.toc a::before{content:counter(a) ". ";color:var(--slate)}
+.toc li:not(:last-child) a::before{content:counter(a) ". ";color:var(--slate)}
 .toc a:hover{background:var(--mist);color:var(--indigo)}
 .box{background:var(--wash);border-radius:6px;padding:22px 24px;margin-bottom:36px}
 main .box h2{font-size:16px;font-weight:400;margin:0 0 10px;padding:0;border:0}
@@ -48,12 +48,12 @@ main b{font-weight:400;color:var(--ink)}
 <body>
 <header><div class="bar"><a class="logo" href="/"><img src="/logos/symbole-clair.svg" alt="" width="40" height="27">Malo OneWeb</a><a class="dl" href="CGV-Malo-OneWeb-v4.pdf" download>Télécharger <span>le PDF</span></a></div></header>
 <div class="wrap">
-<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol><li><a href="#article-1">Identification du prestataire</a></li><li><a href="#article-2">Champ d&#x27;application</a></li><li><a href="#article-3">Prestations concernées</a></li><li><a href="#article-4">Devis et commande</a></li><li><a href="#article-5">Prix</a></li><li><a href="#article-6">Paiement</a></li><li><a href="#article-7">Obligations du Client</a></li><li><a href="#article-8">OneWeb Sites</a></li><li><a href="#article-9">OneWeb Care</a></li><li><a href="#article-10">OneWeb Review</a></li><li><a href="#article-11">OneWeb Local</a></li><li><a href="#article-12">OneWeb Team</a></li><li><a href="#article-13">OneWeb VIP</a></li><li><a href="#article-14">Responsabilité</a></li><li><a href="#article-15">Références</a></li><li><a href="#article-16">Données personnelles</a></li><li><a href="#article-17">Confidentialité</a></li><li><a href="#article-18">Force majeure</a></li><li><a href="#article-19">Modification des CGV</a></li><li><a href="#article-20">Dispositions diverses</a></li><li><a href="#article-21">Droit applicable et litiges</a></li></ol></nav>
+<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol><li><a href="#article-1">Identification du prestataire</a></li><li><a href="#article-2">Champ d&#x27;application</a></li><li><a href="#article-3">Prestations concernées</a></li><li><a href="#article-4">Devis et commande</a></li><li><a href="#article-5">Prix</a></li><li><a href="#article-6">Paiement</a></li><li><a href="#article-7">Obligations du Client</a></li><li><a href="#article-8">OneWeb Sites</a></li><li><a href="#article-9">OneWeb Care</a></li><li><a href="#article-10">OneWeb Review</a></li><li><a href="#article-11">OneWeb Local</a></li><li><a href="#article-12">OneWeb Team</a></li><li><a href="#article-13">OneWeb VIP</a></li><li><a href="#article-14">Responsabilité</a></li><li><a href="#article-15">Références</a></li><li><a href="#article-16">Données personnelles</a></li><li><a href="#article-17">Confidentialité</a></li><li><a href="#article-18">Force majeure</a></li><li><a href="#article-19">Modification des CGV</a></li><li><a href="#article-20">Dispositions diverses</a></li><li><a href="#article-21">Droit applicable et litiges</a></li><li><a href="#article-annexe">Formulaire de rétractation</a></li></ol></nav>
 <main>
 <div class="kick">Malo OneWeb</div>
 <h1>Conditions générales de vente</h1>
 <p class="sub">Version 4 · en vigueur au 1er janvier 2027 · Prestations OneWeb Sites, Care, Review, Local, Team et VIP</p>
-<aside class="box"><h2>L’essentiel</h2><ul><li>Prestations réservées aux professionnels. Prix nets, TVA non applicable (article 293 B du CGI).</li><li>Paiement par virement uniquement. Site, mise en place Local et pack Team : 50 % à la commande, 50 % à la livraison.</li><li>Review, Local et Team : abonnements sans engagement, résiliables avec un mois de préavis. VIP : un an, sans renouvellement automatique.</li><li>Le nom de domaine, la fiche Google, la messagerie et le site (une fois payé) appartiennent au Client.</li></ul></aside>
+<aside class="box"><h2>L’essentiel</h2><ul><li>Prestations ouvertes aux professionnels et aux particuliers. Prix nets, TVA non applicable (article 293 B du CGI). Particuliers : droit de rétractation de 14 jours.</li><li>Paiement par virement uniquement. Site, mise en place Local et pack Team : 50 % à la commande, 50 % à la livraison.</li><li>Review, Local et Team : abonnements sans engagement, résiliables avec un mois de préavis. VIP : un an, sans renouvellement automatique.</li><li>Le nom de domaine, la fiche Google, la messagerie et le site (une fois payé) appartiennent au Client.</li></ul></aside>
 <h2 id="article-1">Article 1 – Identification du prestataire</h2>
 <p>Les présentes conditions générales de vente (ci-après « CGV ») s&#x27;appliquent aux prestations proposées par :</p>
 <ul>
@@ -66,7 +66,7 @@ main b{font-weight:400;color:var(--ink)}
 </ul>
 <p>ci-après « le Prestataire ».</p>
 <h2 id="article-2">Article 2 – Champ d&#x27;application</h2>
-<p>Les présentes CGV s&#x27;appliquent à toute commande passée auprès du Prestataire par un client professionnel (artisan, commerçant, indépendant, profession libérale, société ou association) agissant pour les besoins de son activité, ci-après « le Client ». Les prestations du Prestataire ne sont pas proposées aux consommateurs.</p>
+<p>Les présentes CGV s&#x27;appliquent à toute commande passée auprès du Prestataire, ci-après « le Client », soit par un professionnel (artisan, commerçant, indépendant, profession libérale, société ou association) agissant pour les besoins de son activité, soit par un consommateur, c&#x27;est-à-dire une personne physique agissant à des fins qui n&#x27;entrent pas dans le cadre de son activité commerciale, industrielle, artisanale, libérale ou agricole. Lorsqu&#x27;une disposition ne concerne que l&#x27;un d&#x27;eux, il est désigné « Client professionnel » ou « Client consommateur ».</p>
 <p>Toute commande implique l&#x27;acceptation sans réserve des présentes CGV, qui prévalent sur tout autre document du Client, notamment ses propres conditions d&#x27;achat. Les CGV applicables sont celles en vigueur à la date de la commande. Elles sont consultables à tout moment sur le site du Prestataire et jointes à chaque devis.</p>
 <p>Le devis accepté et, le cas échéant, les conditions particulières qu&#x27;il contient complètent les présentes CGV. En cas de contradiction, le devis prévaut.</p>
 <h2 id="article-3">Article 3 – Prestations concernées</h2>
@@ -84,8 +84,13 @@ main b{font-weight:400;color:var(--ink)}
 <p>Toute prestation fait l&#x27;objet d&#x27;un devis gratuit, valable 30 jours à compter de sa date d&#x27;émission.</p>
 <p>La commande est ferme dès l&#x27;acceptation écrite du devis par le Client (signature ou accord par e-mail) et, pour OneWeb Sites, la mise en place OneWeb Local et le pack OneWeb Team, dès la réception de l&#x27;acompte prévu à l&#x27;article 6.</p>
 <p>Toute demande non prévue au devis fait l&#x27;objet d&#x27;un devis complémentaire ou d&#x27;une intervention OneWeb Care.</p>
+<h3>4.1 Droit de rétractation du Client consommateur</h3>
+<p>Lorsque le contrat est conclu à distance (par e-mail, téléphone ou en ligne) ou hors établissement, le Client consommateur dispose d&#x27;un délai de 14 jours à compter de l&#x27;acceptation du devis pour exercer son droit de rétractation, sans avoir à motiver sa décision (articles L. 221-18 et suivants du Code de la consommation).</p>
+<p>Pour l&#x27;exercer, il adresse au Prestataire, avant l&#x27;expiration de ce délai, une déclaration dénuée d&#x27;ambiguïté, par e-mail à contact@malo-oneweb.fr ou par courrier, en utilisant s&#x27;il le souhaite le formulaire figurant en annexe. Le Prestataire lui rembourse les sommes versées au plus tard dans les 14 jours suivant la réception de sa décision, par le même moyen de paiement.</p>
+<p>Si le Client consommateur demande expressément que la prestation commence avant la fin du délai de rétractation, il reste redevable, en cas de rétractation, d&#x27;un montant proportionnel à ce qui a été fourni jusqu&#x27;à la communication de sa décision (article L. 221-25). Le droit de rétractation ne peut plus être exercé pour une prestation pleinement exécutée avant la fin du délai, lorsque son exécution a commencé après accord préalable exprès du Client consommateur et renoncement exprès à ce droit (article L. 221-28).</p>
+<p>Pour un contrat conclu hors établissement, aucun paiement ne peut être exigé du Client consommateur avant l&#x27;expiration d&#x27;un délai de sept jours à compter de la conclusion du contrat (article L. 221-10).</p>
 <h2 id="article-5">Article 5 – Prix</h2>
-<p>Les prix sont exprimés en euros, nets de taxes : TVA non applicable, article 293 B du Code général des impôts.</p>
+<p>Les prix sont exprimés en euros, nets de taxes : TVA non applicable, article 293 B du Code général des impôts. Ils correspondent au prix total à payer par le Client.</p>
 <p>Les prix applicables sont ceux de la grille tarifaire en vigueur au jour du devis, publiée sur le site du Prestataire, ou ceux indiqués dans le devis.</p>
 <p>Les frais de services tiers (nom de domaine, abonnements à des outils ou plateformes extérieurs, etc.) ne sont pas compris dans les prix du Prestataire, sauf mention contraire dans le devis ou au titre des avantages VIP. Ils sont souscrits au nom du Client et payés directement par lui au fournisseur concerné.</p>
 <p>Le Prestataire peut modifier ses prix à tout moment. Les nouveaux prix s&#x27;appliquent aux commandes passées après leur publication. Pour un abonnement en cours, toute hausse est annoncée au Client au moins un mois à l&#x27;avance ; le Client peut alors résilier son abonnement avant son entrée en vigueur. Les garanties de tarif réservées aux membres VIP sont prévues à l&#x27;article 13.</p>
@@ -101,11 +106,12 @@ main b{font-weight:400;color:var(--ink)}
 <h3>6.2 Moyen de paiement</h3>
 <p>Les paiements s&#x27;effectuent uniquement par virement bancaire, sur le compte indiqué sur la facture. Les factures sont payables à réception. Aucun escompte n&#x27;est accordé en cas de paiement anticipé.</p>
 <h3>6.3 Retard de paiement</h3>
-<p>Conformément à l&#x27;article L. 441-10 du Code de commerce, tout retard de paiement entraîne de plein droit, sans mise en demeure préalable :</p>
+<p>Pour le Client professionnel, conformément à l&#x27;article L. 441-10 du Code de commerce, tout retard de paiement entraîne de plein droit, sans mise en demeure préalable :</p>
 <ul>
 <li>des pénalités de retard calculées au taux égal à trois fois le taux d&#x27;intérêt légal, exigibles dès le lendemain de la date d&#x27;échéance ;</li>
 <li>une indemnité forfaitaire pour frais de recouvrement de 40 €.</li>
 </ul>
+<p>Pour le Client consommateur, toute somme restée impayée à son échéance produit des intérêts au taux légal à compter de la réception d&#x27;une mise en demeure.</p>
 <h3>6.4 Suspension en cas d&#x27;impayé</h3>
 <p>Après une relance restée sans effet :</p>
 <ul>
@@ -219,17 +225,18 @@ main b{font-weight:400;color:var(--ink)}
 <p>Le prix de l&#x27;abonnement VIP peut évoluer pour les nouveaux souscripteurs, notamment lors de l&#x27;ajout de nouveaux avantages. Toute nouvelle grille s&#x27;applique au premier jour d&#x27;un mois et est annoncée à l&#x27;avance.</p>
 <p>Le Client membre VIP conserve le tarif auquel il a souscrit tant qu&#x27;il renouvelle son abonnement sans interruption à chaque échéance. En cas d&#x27;interruption, une nouvelle souscription se fait au tarif alors en vigueur.</p>
 <h3>13.5 Résiliation</h3>
-<p>Le Client peut renoncer à son abonnement VIP à tout moment. L&#x27;année payée n&#x27;est pas remboursée, même partiellement ; les avantages restent acquis jusqu&#x27;à l&#x27;échéance.</p>
+<p>Le Client peut renoncer à son abonnement VIP à tout moment. L&#x27;année payée n&#x27;est pas remboursée, même partiellement ; les avantages restent acquis jusqu&#x27;à l&#x27;échéance. Pour le Client consommateur, cette disposition s&#x27;applique sans préjudice de son droit de rétractation (article 4.1).</p>
 <h2 id="article-14">Article 14 – Responsabilité</h2>
 <p>Le Prestataire est tenu à une obligation de moyens.</p>
 <ul>
 <li>Visibilité : le Prestataire ne garantit aucune position dans les résultats des moteurs de recherche, aucun nombre de visites, d&#x27;appels, d&#x27;avis ou de clients.</li>
 <li>Services tiers : les prestations reposent en partie sur des services tiers (hébergeurs, fournisseurs de noms de domaine, Google, services d&#x27;envoi de SMS ou d&#x27;e-mails, etc.). Le Prestataire ne peut être tenu responsable de leurs interruptions, modifications, changements de tarifs ou décisions.</li>
 <li>Contenus : le Client est seul responsable des contenus qu&#x27;il fournit et des informations publiées à sa demande.</li>
-<li>Limite : si la responsabilité du Prestataire était engagée, elle serait limitée aux dommages directs et au montant payé par le Client pour la prestation concernée, et pour un abonnement, aux sommes payées au cours des 12 derniers mois. Le Prestataire n&#x27;est pas responsable des dommages indirects, tels qu&#x27;une perte de chiffre d&#x27;affaires ou de clientèle.</li>
+<li>Limite : pour le Client professionnel, si la responsabilité du Prestataire était engagée, elle serait limitée aux dommages directs et au montant payé par le Client pour la prestation concernée, et pour un abonnement, aux sommes payées au cours des 12 derniers mois. Le Prestataire n&#x27;est pas responsable des dommages indirects, tels qu&#x27;une perte de chiffre d&#x27;affaires ou de clientèle.</li>
 </ul>
+<p>Lorsque le Client est un consommateur, aucune stipulation des présentes CGV ne limite ni n&#x27;exclut les droits et garanties que lui reconnaît la loi. Il bénéficie notamment de la garantie légale de conformité applicable aux contenus et services numériques (articles L. 224-25-12 et suivants du Code de la consommation) et, pour les supports matériels remis, de la garantie légale de conformité et de la garantie des vices cachés (articles 1641 et suivants du Code civil).</p>
 <h2 id="article-15">Article 15 – Références</h2>
-<p>Le Prestataire peut mentionner les réalisations effectuées pour le Client (nom, logo, aperçu du site ou de la page) dans ses références (site, réseaux sociaux, supports commerciaux), sauf refus écrit du Client.</p>
+<p>Le Prestataire peut mentionner les réalisations effectuées pour le Client (nom, logo, aperçu du site ou de la page) dans ses références (site, réseaux sociaux, supports commerciaux), sauf refus écrit du Client. Pour un Client consommateur, aucune référence à son nom ou à sa réalisation n&#x27;est faite sans son accord préalable.</p>
 <h2 id="article-16">Article 16 – Données personnelles</h2>
 <h3>16.1 Données du Client</h3>
 <p>Le Prestataire traite les données personnelles du Client et de ses interlocuteurs (coordonnées, échanges, informations de facturation) pour l&#x27;exécution des prestations, la facturation, la relation commerciale et le respect de ses obligations légales. Ces données ne sont ni vendues ni cédées. Elles peuvent être confiées aux prestataires techniques nécessaires (messagerie, hébergement, envoi de SMS ou d&#x27;e-mails), dans la limite de ce qui est utile.</p>
@@ -247,7 +254,19 @@ main b{font-weight:400;color:var(--ink)}
 <h2 id="article-20">Article 20 – Dispositions diverses</h2>
 <p>Si une clause des présentes CGV était déclarée nulle, les autres clauses resteraient applicables. Le fait pour une partie de ne pas se prévaloir d&#x27;un manquement ne vaut pas renonciation à s&#x27;en prévaloir ultérieurement.</p>
 <h2 id="article-21">Article 21 – Droit applicable et litiges</h2>
-<p>Les présentes CGV sont soumises au droit français. En cas de litige, les parties rechercheront d&#x27;abord une solution amiable. À défaut d&#x27;accord dans un délai de 30 jours, le litige sera porté devant les tribunaux compétents de Toulouse.</p>
+<p>Les présentes CGV sont soumises au droit français. En cas de litige, les parties rechercheront d&#x27;abord une solution amiable.</p>
+<p>Médiation de la consommation : après une réclamation écrite adressée au Prestataire et restée sans réponse satisfaisante, le Client consommateur peut recourir gratuitement à un médiateur de la consommation, conformément aux articles L. 612-1 et suivants du Code de la consommation. Les coordonnées du médiateur retenu par le Prestataire seront précisées dans les présentes CGV dès son adhésion. Le Client consommateur peut également saisir la juridiction compétente selon les règles de droit commun.</p>
+<p>Pour le Client professionnel, à défaut d&#x27;accord amiable dans un délai de 30 jours, le litige sera porté devant les tribunaux compétents de Toulouse.</p>
+<h2 id="article-annexe">Annexe – Formulaire de rétractation</h2>
+<p>(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)</p>
+<p>À l&#x27;attention de Malo OneWeb, 45 chemin du Bois de la Pierre, 31410 Longages – contact@malo-oneweb.fr :</p>
+<p>Je vous notifie par la présente ma rétractation du contrat portant sur la prestation de services ci-dessous :</p>
+<p>Prestation : ……………………………………………</p>
+<p>Commandée le : ………………………  Devis n° : ………………………</p>
+<p>Nom du consommateur : ……………………………………………</p>
+<p>Adresse du consommateur : ……………………………………………</p>
+<p>Signature du consommateur (uniquement en cas de notification sur papier) : ………………………</p>
+<p>Date : ………………………</p>
 <p class="end">Version 4 – en vigueur au 1er janvier 2027. Malo OneWeb · contact@malo-oneweb.fr · 07 77 78 85 62</p>
 </main>
 </div>
